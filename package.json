@@ -9,7 +9,26 @@
   "dependencies": {
     "gray-matter": "^4.0.3"
   },
-  "keywords": ["markdown", "mdx", "nextjs", "blog", "pexels", "frontmatter", "cli"],
+  "keywords": [
+    "markdown",
+    "mdx",
+    "nextjs",
+    "blog",
+    "pexels",
+    "frontmatter",
+    "cli"
+  ],
   "author": "Zayne Lovecraft",
-  "license": "MIT"
+  "license": "MIT",
+  "files": [
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaynelovecraft/md-cover.git"
+  },
+  "homepage": "https://www.zaynelovecraft.com/articles/building-custom-mcp-servers-typescript-youtube-skills",
+  "bugs": {
+    "url": "https://github.com/zaynelovecraft/md-cover/issues"
+  }
 }
